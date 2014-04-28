@@ -1,9 +1,9 @@
 Changelog for hydra
 -------------------
 
-Release 7.7
+Release 8.0
 * Added module for redis (submitted by Alejandro Ramos, thanks!)
-* Added patch which adds Unicode support for the SMB module (thanks to Max Kosmach")
+* Added patch which adds Unicode support for the SMB module (thanks to Max Kosmach)
 * Added initial interactive password authentication test for ssh (thanks to Joshua Houghton for submitting)
 * Bugfixes for -x option:
   - password tries were lost when connection errors happened (thanks to Vineet Kumar for reporting)
@@ -13,6 +13,7 @@ Release 7.7
 * Added gcc compilation security options (if detected to be supported by configure script)
 * Enhancements to the secure compilation options
 * Checked code with cppcheck and fixed some minor issues. surprised it were so few and unlikely stuff :-)
+* Checked code with Coverity. Fixed a lot of small and medium issues.
 
 
 Release 7.6
